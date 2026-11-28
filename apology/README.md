@@ -44,13 +44,13 @@ hero:            { src: "assets/hero.jpg", type: "image" },
 "final-sunrise": { src: "assets/final-sunrise.jpg", type: "image" },
 
 "voice-note":    { src: "assets/voice-note.mp3", type: "audio" },
-"apology-video": { src: "", type: "video", poster: "assets/final-sunrise.jpg" },
-"video-poster":  { src: "assets/final-sunrise.jpg", type: "image" },
+"apology-video": { src: "assets/apology-web.mp4", type: "video", poster: "assets/video-poster.jpg" },
+"video-poster":  { src: "assets/video-poster.jpg", type: "image" },
 song:            { src: "", type: "audio" },
 ```
 
 - **Voice note:** wired to `assets/voice-note.mp3` — replace that file with your final recording and it plays with animated waveform bars and a running timer. To use a different filename, change `"voice-note".src`. If the file is missing, the player falls back to reading `VOICE_SAMPLE_TEXT` aloud.
-- **Apology video:** set `"apology-video".src` to your clip, e.g. `"assets/apology.mp4"`, and change `"video-poster".src` to a cover frame. The video then plays in the card with native controls. Until then, the card shows the sample cover with a labelled play button.
+- **Apology video:** wired to `assets/apology-web.mp4` — a browser-friendly H.264, 720×1280 version of your clip (7.7 MB), with `assets/video-poster.jpg` as its cover frame. The card switches to a portrait frame so nothing gets cropped. Replace that file with your final cut using the same name. The original HEVC upload stays local as `assets/apology-video.mp4` — it isn't used by the site (many browsers can't play HEVC) and isn't uploaded to Pages.
 - **Background music:** set `song.src` to an MP3. With no song, the ♪ button plays a soft generated chord pad. The envelope makes a paper rustle when opened.
 - Photos/videos elsewhere use `type: "image"` or `type: "video"`. Direct `https://` URLs work too.
 

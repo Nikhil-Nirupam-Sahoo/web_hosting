@@ -422,6 +422,8 @@ body.is-locked { overflow: hidden; }
 #voiceAudio { display: none; }
 
 .video-frame { position: relative; aspect-ratio: 16 / 10; margin-top: 1.6rem; border-radius: 14px; }
+/* Your clip is portrait — give it a portrait frame so nothing gets cropped. */
+.video-frame.has-video { width: min(100%, 320px); aspect-ratio: 9 / 16; margin-left: auto; margin-right: auto; }
 /* The poster has its own slot so renderMedia() never wipes the controls. */
 .video-poster { position: absolute; inset: 0; border-radius: 14px; overflow: hidden; }
 .video-frame img, .video-frame video { width: 100%; height: 100%; object-fit: cover; }

@@ -19,8 +19,8 @@ const MEDIA = {
 
   // Your real voice note is in place; the video card still shows its sample cover.
   "voice-note":    { src: "assets/voice-note.mp3", type: "audio" },
-  "apology-video": { src: "", type: "video", poster: "assets/final-sunrise.jpg" },
-  "video-poster":  { src: "assets/final-sunrise.jpg", type: "image", alt: "" },
+  "apology-video": { src: "assets/apology-web.mp4", type: "video", poster: "assets/video-poster.jpg" },
+  "video-poster":  { src: "assets/video-poster.jpg", type: "image", alt: "" },
 
   song: { src: "", type: "audio" },
 };
