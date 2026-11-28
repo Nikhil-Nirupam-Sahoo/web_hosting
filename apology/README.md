@@ -28,7 +28,7 @@ const LOCK = {
 };
 ```
 
-She types her name to unlock the page. Matching ignores capital letters and extra spaces. Wrong answers shake the lock and show a gentle nudge; after two tries the hint gets more explicit. With `remember: true`, refreshing the tab keeps it unlocked, but a new tab asks again. Set it to `false` if you want the question every time.
+She types her name to unlock the page — either **Anamika Suryawanshi** or just **Anamika** works. Matching ignores capital letters and extra spaces. Wrong answers shake the lock and show a gentle nudge; after two tries the hint gets more explicit. With `remember: true`, refreshing the tab keeps it unlocked, but a new tab asks again. Set it to `false` if you want the question every time.
 
 **This is a cute gate, not real security.** Anyone with the site files can read the answer in `script.js`. Don't use it for anything sensitive.
 
@@ -81,5 +81,7 @@ The three rotating typewriter phrases are in `typewriter()` in `script.js`.
 ## Sharing
 
 Send the whole folder (the `assets/` files are needed), or drag it onto Netlify / Vercel / GitHub Pages.
+
+**Live copy:** https://nikhil-nirupam-sahoo.github.io/web_hosting/apology/ — Pages caches files for 10 minutes. After an update, bump `?v=2` on the `styles.css` and `script.js` links near the top/bottom of `index.html` so browsers fetch fresh copies immediately.
 
 Made with love, and a little bit of guilt. ♥

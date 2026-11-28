@@ -35,7 +35,7 @@ const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").match
    ============================================================ */
 const LOCK = {
   name: "Anamika Suryawanshi",      // her full name — the unlock answer
-  aliases: [],                      // e.g. ["baby", "my love"] — optional extras
+  aliases: ["Anamika"],             // also accepts just her first name
   hint: "psst… it's your name ♥",
   subtitle: "I made this for someone specific. Tell me who you are.",
   remember: true,                   // stay unlocked for this browser tab session
@@ -789,13 +789,15 @@ function setupLock() {
 
   const accepted = [LOCK.name].concat(LOCK.aliases || []).filter(Boolean).map(normaliseName);
   let wrong = 0;
+  let finished = false;
 
-  form.addEventListener("submit", (event) => {
-    if (event && typeof event.preventDefault === "function") event.preventDefault();
+  function tryUnlock() {
+    if (finished) return;
     const answer = normaliseName(input.value);
     if (!answer) return;
 
     if (accepted.indexOf(answer) !== -1) {
+      finished = true;
       unlock();
       window.setTimeout(() => { if (screen.parentNode) screen.remove(); }, 900);
       return;
@@ -809,6 +811,11 @@ function setupLock() {
     card.classList.add("is-wrong");
     input.value = "";
     input.focus();
+  }
+
+  form.addEventListener("submit", (event) => {
+    if (event && typeof event.preventDefault === "function") event.preventDefault();
+    tryUnlock();
   });
 
   input.addEventListener("input", () => {
