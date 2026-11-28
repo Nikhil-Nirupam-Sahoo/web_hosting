@@ -20,7 +20,7 @@ At the top of `script.js`, in `LOCK`:
 
 ```js
 const LOCK = {
-  name: "love",    // ← change this to HER name
+  name: "Anamika Suryawanshi", // the unlock answer
   aliases: [],     // optional: ["baby", "my love"]
   hint: "psst… it's your name ♥",
   subtitle: "I made this for someone specific. Tell me who you are.",

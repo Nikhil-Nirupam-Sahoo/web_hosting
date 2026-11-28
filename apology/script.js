@@ -29,12 +29,12 @@ const HEART_TONES = ["#ff7aa8", "#ff9e7d", "#ffd98a", "#c9a7ff", "#ffb4cd", "#a7
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 /* ============================================================
-   THE LOCK — change `name` to HER name before you share this.
+   THE LOCK — she types her name to open the page.
    This is a sweet gate, not real security: the answer is visible
    in the source, so don't use it to protect anything sensitive.
    ============================================================ */
 const LOCK = {
-  name: "love",                     // ← REPLACE WITH HER NAME
+  name: "Anamika Suryawanshi",      // her full name — the unlock answer
   aliases: [],                      // e.g. ["baby", "my love"] — optional extras
   hint: "psst… it's your name ♥",
   subtitle: "I made this for someone specific. Tell me who you are.",
