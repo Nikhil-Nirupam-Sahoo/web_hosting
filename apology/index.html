@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#170c24" />
+  <meta name="description" content="A little something for you." />
+  <title>For You — I'm Sorry ♥</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Fredoka:wght@500;600;700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="is-locked">
+  <!-- =================== PRIVATE LOCK ==================== -->
+  <div class="lock-screen" id="lockScreen" role="dialog" aria-modal="true" aria-labelledby="lockTitle">
+    <div class="lock-card" id="lockCard">
+      <div class="lock-icon" aria-hidden="true">
+        <span class="lock-shackle"></span>
+        <span class="lock-body"><span class="lock-keyhole"></span></span>
+      </div>
+
+      <p class="chip">private · just for you</p>
+      <h1 class="lock-title" id="lockTitle">One thing first.</h1>
+      <p class="lock-sub" id="lockSub">I made this for someone specific. Tell me who you are.</p>
+
+      <form class="lock-form" id="lockForm" autocomplete="off">
+        <label class="sr-only" for="lockInput">Your name</label>
+        <input id="lockInput" name="name" type="text" placeholder="your name" autocapitalize="off" autocomplete="off" spellcheck="false" required />
+        <button class="btn btn-primary lock-submit" type="submit">unlock ♥</button>
+      </form>
+
+      <p class="lock-hint" id="lockHint">psst… it's your name ♥</p>
+      <p class="lock-error" id="lockError" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <div class="bg-blobs" aria-hidden="true">
+    <span class="blob blob-a"></span>
+    <span class="blob blob-b"></span>
+    <span class="blob blob-c"></span>
+    <span class="blob blob-d"></span>
+  </div>
+  <div class="stars" id="stars" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <button class="music-toggle" id="musicToggle" aria-label="Turn on music" aria-pressed="false">
+    <span class="music-icon" aria-hidden="true">♪</span>
+    <span class="music-label">play something soft</span>
+  </button>
+  <a class="top-link" href="#top" aria-label="Back to top">↑</a>
+
+  <main>
+    <!-- ====================== HERO ======================= -->
+    <section class="hero" id="top">
+      <div class="hero-media media-slot" data-media="hero" aria-hidden="true"></div>
+      <div class="hero-veil" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <p class="chip hero-chip reveal">✦ &nbsp;a little something for you</p>
+        <h1 class="hero-title reveal" style="--delay: .08s">I'm <em>sorry.</em></h1>
+        <p class="type-line reveal" style="--delay: .16s">
+          <span id="typeText"></span><span class="caret" aria-hidden="true"></span>
+        </p>
+        <div class="hero-actions reveal" style="--delay: .24s">
+          <a class="btn btn-primary" href="#night">start here ↓</a>
+          <a class="btn btn-outline" href="#finale">take me to the envelope ♥</a>
+        </div>
+      </div>
+
+      <div class="float-notes" aria-hidden="true">
+        <span class="float-note note-1">4:05 am</span>
+        <span class="float-note note-2">you needed me</span>
+        <span class="float-note note-3">never again ♥</span>
+      </div>
+
+      <div class="scroll-cue" aria-hidden="true"><span>scroll</span><span class="scroll-line"></span></div>
+    </section>
+
+    <!-- ==================== MARQUEE ====================== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>I'M SORRY ✦ I LOVE YOU ✦ I'LL DO BETTER ✦ YOU COME FIRST ✦&nbsp;</span>
+        <span>I'M SORRY ✦ I LOVE YOU ✦ I'LL DO BETTER ✦ YOU COME FIRST ✦&nbsp;</span>
+      </div>
+    </div>
+
+    <!-- ==================== THE NIGHT ==================== -->
+    <section class="section night" id="night">
+      <div class="section-inner">
+        <div class="section-head">
+          <p class="eyebrow reveal">the minute I keep replaying</p>
+          <h2 class="section-title reveal" style="--delay: .06s">You reached for me.<br /><em>I was gone.</em></h2>
+        </div>
+
+        <div class="night-grid">
+          <div class="timeline">
+            <article class="tl-item reveal-left" style="--tone: #ff7aa8">
+              <span class="tl-time">4:05 am</span>
+              <span class="tl-dot" aria-hidden="true"></span>
+              <div class="tl-card">
+                <h3>“hey... are you awake?”</h3>
+                <p>Two words I would have answered in a second — if I'd been awake to see them.</p>
+              </div>
+            </article>
+
+            <article class="tl-item reveal-right" style="--tone: #ffd98a">
+              <span class="tl-time">4:21 am</span>
+              <span class="tl-dot" aria-hidden="true"></span>
+              <div class="tl-card">
+                <h3>You waited. I never came.</h3>
+                <p>I hate imagining you staring at that screen, wondering if I even cared.</p>
+              </div>
+            </article>
+
+            <article class="tl-item reveal-left" style="--tone: #c9a7ff">
+              <span class="tl-time">5:29 am</span>
+              <span class="tl-dot" aria-hidden="true"></span>
+              <div class="tl-card">
+                <h3>I woke up to a quiet phone.</h3>
+                <p>Everything was fine for me. It wasn't fine for you. That's what I can't shake.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="phone-wrap reveal-right" style="--delay: .2s">
+            <span class="sticker">missed it 🥺</span>
+            <div class="phone">
+              <div class="phone-notch" aria-hidden="true"></div>
+              <div class="phone-screen">
+                <div class="phone-header">
+                  <div class="avatar" aria-hidden="true">♥</div>
+                  <div><strong>you</strong><small>active now</small></div>
+                  <span class="phone-dots" aria-hidden="true">•••</span>
+                </div>
+                <div class="chat">
+                  <div class="bubble">hey... are you awake?</div>
+                  <div class="bubble">I really needed you tonight 🥺</div>
+                  <div class="bubble typing" aria-label="waiting for a reply"><i></i><i></i><i></i></div>
+                  <p class="chat-time">4:21 am · no reply</p>
+                </div>
+                <div class="phone-input" aria-hidden="true">Message...</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ THE ENVELOPE (MIDDLE OF THE PAGE) ======== -->
+    <section class="finale finale-mid" id="finale">
+      <div class="finale-bg media-slot" data-media="final-sunrise" aria-hidden="true"></div>
+      <div class="finale-veil" aria-hidden="true"></div>
+
+      <div class="envelope-stage" id="envelopeStage">
+        <p class="env-hint" id="envHint">tap the envelope ♥</p>
+
+        <div class="envelope-wrap">
+          <div class="env-letter-out" id="envLetterOut" aria-hidden="true">
+            <button class="env-note-edit" id="envNoteEditBtn" type="button">✎ write my own</button>
+            <span class="env-letter-greeting" id="envLetterGreeting">Hey love,</span>
+            <div class="env-letter-lines" id="envLetterLines"></div>
+            <div class="env-letter-sign">
+              <span id="envLetterSignOff">All my love,</span><strong id="envLetterName">me ♥</strong>
+            </div>
+          </div>
+          <button class="envelope" id="envelopeBtn" aria-label="Open the envelope">
+            <span class="env-back"></span>
+            <span class="env-front"></span>
+            <span class="env-flap"></span>
+            <span class="env-seal">♥</span>
+          </button>
+        </div>
+
+        <div class="opened-card" id="openedCard">
+          <p class="chip">the last page</p>
+          <h2 class="final-title">Can we start again?</h2>
+          <p class="final-sub">I'll answer every call. I'll check in every night. Starting right now.</p>
+
+          <div class="button-row">
+            <button class="btn btn-yes" id="yesBtn">yes, I forgive you ♥</button>
+            <button class="btn btn-no" id="noBtn">not yet...</button>
+          </div>
+
+          <div class="yes-message" id="yesMessage" role="status" aria-live="polite">
+            <p class="yes-title">You just made my whole world warm again.</p>
+            <p>Tonight I'm staying awake. Tomorrow I'll show you what I mean.</p>
+            <span class="yes-heart">♥</span>
+          </div>
+        </div>
+
+        <div class="hearts-layer" id="heartsLayer" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- ================== PROMISES ======================= -->
+    <section class="section promises" id="promises">
+      <div class="section-inner">
+        <div class="section-head">
+          <p class="eyebrow reveal">what changes now</p>
+          <h2 class="section-title reveal" style="--delay: .06s">Three things <em>I promise.</em></h2>
+        </div>
+
+        <div class="promise-grid">
+          <article class="promise-card reveal" style="--delay: .05s; --tone: #ff7aa8">
+            <span class="promise-num">01</span>
+            <h3>I'll answer.</h3>
+            <p>No more sleeping through the messages that matter. If you reach for me, I'll be there.</p>
+          </article>
+          <article class="promise-card reveal" style="--delay: .14s; --tone: #ffd98a">
+            <span class="promise-num">02</span>
+            <h3>I'll listen first.</h3>
+            <p>I won't wait until you're upset to understand. I'll ask how you are, and mean it.</p>
+          </article>
+          <article class="promise-card reveal" style="--delay: .23s; --tone: #c9a7ff">
+            <span class="promise-num">03</span>
+            <h3>I'll show up.</h3>
+            <p>Not just the big days. The quiet, ordinary nights too — the ones you needed me most.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================== MEMORIES ====================== -->
+    <section class="section memories" id="memories">
+      <div class="section-inner">
+        <div class="section-head">
+          <p class="eyebrow reveal">the good stuff</p>
+          <h2 class="section-title reveal" style="--delay: .06s">Us, in little frames.</h2>
+        </div>
+
+        <div class="polaroid-grid">
+          <!-- SAMPLE MEDIA: paths are set in script.js MEDIA -->
+          <figure class="polaroid reveal-tilt" style="--tilt: -5deg; --tone: #ff7aa8">
+            <span class="tape" aria-hidden="true"></span>
+            <div class="photo media-slot" data-media="memory-night"></div>
+            <figcaption>you, looking up at the sky</figcaption>
+          </figure>
+          <figure class="polaroid reveal-tilt" style="--delay: .12s; --tilt: 4deg; --tone: #ffd98a">
+            <span class="tape" aria-hidden="true"></span>
+            <div class="photo media-slot" data-media="memory-lake"></div>
+            <figcaption>that morning with you</figcaption>
+          </figure>
+          <figure class="polaroid reveal-tilt" style="--delay: .24s; --tilt: -2deg; --tone: #c9a7ff">
+            <span class="tape" aria-hidden="true"></span>
+            <div class="photo media-slot" data-media="memory-us"></div>
+            <figcaption>us, being us ♥</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= VOICE + VIDEO =================== -->
+    <section class="section gifts" id="gifts">
+      <div class="section-inner">
+        <div class="section-head">
+          <p class="eyebrow reveal">two things you can press play on</p>
+          <h2 class="section-title reveal" style="--delay: .06s">Listen. <em>Then watch.</em></h2>
+        </div>
+
+        <div class="gift-grid">
+          <article class="gift-card reveal-left">
+            <div class="gift-top">
+              <span class="gift-icon" aria-hidden="true">🎙</span>
+              <span class="gift-label">01 · voice note</span>
+            </div>
+            <h3>Some things sound better in my voice.</h3>
+            <p>I said it out loud because typing it didn't feel like enough.</p>
+
+            <button class="voice-play" id="voicePlay" aria-label="Play voice note">
+              <span class="voice-play-icon" id="voicePlayIcon" aria-hidden="true">▶</span>
+              <span id="voicePlayLabel">play my voice note</span>
+            </button>
+
+            <div class="waveform" id="waveform" aria-hidden="true"></div>
+            <div class="voice-meta">
+              <span id="voiceTime">0:00</span>
+              <span id="voiceStatus">tap to listen ♥</span>
+            </div>
+            <audio id="voiceAudio" preload="metadata"></audio>
+          </article>
+
+          <article class="gift-card reveal-right" style="--delay: .14s">
+            <div class="gift-top">
+              <span class="gift-icon" aria-hidden="true">🎬</span>
+              <span class="gift-label">02 · apology video</span>
+            </div>
+            <h3>No edits. No pretending.</h3>
+            <p>Just me, saying what I should have said that night.</p>
+
+            <div class="video-frame">
+              <div class="video-poster media-slot" data-media="video-poster" aria-hidden="true"></div>
+              <button class="video-play" id="videoPlay" aria-label="Play apology video">▶</button>
+              <span class="video-hint" id="videoHint">your video goes here ♥</span>
+              <video id="apologyVideo" playsinline controls preload="metadata" hidden></video>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============== PLAY WITH THIS (NO LETTER) ========== -->
+    <section class="section play" id="play">
+      <div class="section-inner">
+        <div class="section-head">
+          <p class="eyebrow reveal">one more thing</p>
+          <h2 class="section-title reveal" style="--delay: .06s">Go on, <em>play with this.</em></h2>
+        </div>
+
+        <div class="play-grid">
+          <article class="play-card reveal-left">
+            <span class="play-label">01 · tap for a reason</span>
+            <div class="reason-box" id="reasonBox" aria-live="polite">
+              <span class="reason-text" id="reasonText">Tap the button. I'll tell you why I love you.</span>
+            </div>
+            <button class="btn btn-outline" id="reasonBtn">another reason ♥</button>
+          </article>
+
+          <article class="play-card reveal-right" style="--delay: .14s">
+            <span class="play-label">02 · how much?</span>
+            <input class="love-slider" id="loveSlider" type="range" min="1" max="100" value="72" aria-label="How much I love you" />
+            <div class="love-readout">
+              <span class="love-heart" id="loveHeart">♥</span>
+              <span class="love-value" id="loveValue">72%</span>
+            </div>
+            <p class="love-caption" id="loveCaption">and it keeps growing</p>
+          </article>
+
+          <article class="play-card reveal" style="--delay: .22s">
+            <span class="play-label">03 · make it rain</span>
+            <button class="rain-btn" id="rainBtn">send hearts ♥</button>
+            <p class="rain-note" id="rainNote">Tap as many times as you like.</p>
+            <div class="mini-hearts" id="miniHearts" aria-hidden="true"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made for you, with all of me.</p>
+    <small>the photos are samples — ours go here</small>
+    <a class="footer-top" href="#top">back to the top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
